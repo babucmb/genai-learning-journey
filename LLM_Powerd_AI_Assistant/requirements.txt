@@ -5,7 +5,7 @@ pyaudio
 python-dotenv  # help to access API key from local env
 streamlit
 
-
+# Use env creation or python versions and libraries
 # pip install -r requirements.txt
 # OR
 # pip install streamlit groq speechrecognition pyttsx3 pyaudio dotenv
