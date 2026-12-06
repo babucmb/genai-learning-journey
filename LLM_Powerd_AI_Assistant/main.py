@@ -1,4 +1,4 @@
-# Project Name: LLM powered Voice/Chat Assistant
+# Project Name: LLM powered Voice/Chat Assistant By Calling API
 # Use the LLMs
 # Calling LLM with API
 # Building frintend using Streamlit
