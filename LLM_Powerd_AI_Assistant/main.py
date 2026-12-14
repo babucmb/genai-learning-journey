@@ -1,7 +1,7 @@
 # Project Name: LLM powered Voice/Chat Assistant By Calling API
 # Use the LLMs
 # Calling LLM with API
-# Building frintend using Streamlit
+# Building frontend using Streamlit
 # Text to Voice conversion
 # Voice to text conversion
 # Use the Groq platform
