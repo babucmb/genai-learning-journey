@@ -1,0 +1,1 @@
+#  pip install -U langchain langchain-google-genai python-dotenv
