@@ -20,21 +20,21 @@ placeholder=st.empty()   #  reserve some space on the page to write the content
 
 # click button to start processing URL's
 if process_url_button:
-    urls=[url for url in (url1, url2, url3) if url !=' ']   # storing URLS in a list together
+    urls=[url for url in (url1, url2, url3) if url.strip()]   # storing URLS in a list together
 
     # process the URL'S
     # Here process_urls() function will process the data on the given url
 
     for status in process_urls(urls):
         placeholder.text(status)
-query =placeholder.text_input("Enter your Query")
+query =st.text_input("Enter you Query", key="user_query")
 
 # 1. Based upon questions extract the data from chromadb
 # 2. Send the data and question to LLM for Processing
 # 3. Show the final result
 
 if query:
-    answer, sources=generate_answer(query)
+    answer=generate_answer(query)
 
     st.subheader("Answers for your Question Mawa...")
     st.write(answer)
