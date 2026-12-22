@@ -1,4 +1,5 @@
-# Agent --> LLM+tools+Memory
+# Agent --> LLM+tools+Memory 
+# It can consist with tools and Memory actions for past prompts
 
 # Libraries
 #Helps in importing API key from .env file
