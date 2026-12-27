@@ -1,4 +1,4 @@
-# Langgraph with conditional edge
+# Langgraph with conditional edge:- It helps to handle different Conditional Edges
 # START -> Analyse- Conditional Edge -> Success Node OR Revision Node -> ED
 from langgraph.graph import StateGraph, START, END
 from typing_extensions import TypedDict
